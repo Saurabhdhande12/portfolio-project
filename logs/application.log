@@ -1,0 +1,7 @@
+INFO Service Started
+INFO Health Check Passed
+ERROR Database Connection Failed
+WARNING High CPU Usage
+ERROR API Timeout
+ERROR API Timeout
+INFO Request Processed
